@@ -15,11 +15,6 @@
 
 /*** DCS IPC Message Header ************************************************/
 
-//typedef struct _DCS_IPCMSG_HDR {
-//    uint16_t    opcode;                     /* the IPC message type code   */
-//    uint16_t    msglen;                     /* length of hdr & msg data    */
-//} DCS_IPCMSG_HDR;
-
 /* Define the default message header structure */
 typedef IPCMSG_HDR DCS_IPCMSG_HDR;
 
